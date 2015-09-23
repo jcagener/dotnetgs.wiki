@@ -1,0 +1,1 @@
+Checking what a sidebar would look like
