@@ -8,6 +8,7 @@ The application requires database and shall provide online and batch processes.
 ### The Online Interface
 
 The following aspects will need to be addressed
+
 1. User Experience (UX)
 1. Session Management
 
