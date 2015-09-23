@@ -11,9 +11,11 @@ The following aspects will need to be addressed
 
 1. **User Experience (UX)**
 1. **Session Management**
-    Authorization
-    Expiration
+1. **Batch Management**
 
 
+### The Batch Process
 
-### The Batch Interface
+1. **Scheduling**
+1. **Reports**
+1. **Logging**
