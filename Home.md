@@ -9,10 +9,10 @@ The application requires database and shall provide online and batch processes.
 
 The following aspects will need to be addressed
 
-1. User Experience (UX)
-1. Session Management
-1. 1. Authorization
-1. 1. Expiration
+1. **User Experience (UX)**
+1. **Session Management**
+    Authorisation
+    Expiration
 
 
 
