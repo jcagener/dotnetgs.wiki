@@ -2,14 +2,13 @@ This section would contain list of coding patterns to be utilised to make the mo
 
 1. Dictionary
 
+`
+    The dictionary is a special collection which allows the keying by value.
 ``
-The dictionary is a special collection which allows the keying by value.`
-
-Configuration data that are reference with multiple keys (e.g. product/benefit/state/...) would be ideal candidates
-to be stored in a dictionary.
-
-As a result accessing a particular could be coded as follows:
-
+    Configuration data that are reference with multiple keys (e.g. product/benefit/state/...) would be ideal     candidates
+    to be stored in a dictionary.
+``
+    As a result accessing a particular could be coded as follows:
+``
 ConfigData[product][benefit][state]['STDY'].value which could be the stamp duty value for a specific product, benefit and state.
-
-``
+`
