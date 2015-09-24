@@ -18,7 +18,7 @@ Collections of fields will be grouped to add context. For example, client detail
 
 The following would be utilised to implement grouping:
 
-1. Tabs
+1. Tabs (Horizontal and Vertical (accordion))
 1. Tables
 1. Boxes
 
