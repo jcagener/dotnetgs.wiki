@@ -17,6 +17,7 @@ One specific area shall be appointed to display pertinent messages. In addition,
 Collections of fields will be grouped to add context. For example, client details could be sub-grouped into contact details, employment, skillsets, etc.
 
 The following would be utilised to implement grouping:
+
 1. Tabs
 1. Tables
 1. Boxes
