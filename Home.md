@@ -1,8 +1,10 @@
 ## Gettings Started with Dot Net MVC (from a legacy environment)
 
 <pre>
-The objective of this project is to identify the various concerns when creating a Dot Net platform to run an existing business application.  
-As a starting point the MVC design pattern will be used as the guiding principle.
+The objective of this project is to identify the various concerns when 
+creating a Dot Net platform to run an existing business application.  
+As a starting point the MVC design pattern will be used as the guiding 
+principle.
 </pre>
 
 ### The Application
