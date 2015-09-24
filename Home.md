@@ -31,9 +31,9 @@ The following aspects will need to be addressed
 
 1. Coding Standards
 
-1.1. C#
-1.1. Javascript
-1.1. HTML/CSS
+    1. C#
+    1. Javascript
+    1. HTML/CSS
 
 1. Testing
 1. Documentation
