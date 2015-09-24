@@ -9,7 +9,7 @@ The application requires database and shall provide online and batch processes.
 
 The following aspects will need to be addressed
 
-1. [User Experience (UX)](/User-Experience)
+1. [User Experience (UX)](../wiki/User-Experience)
 1. Session Management
 1. Batch Management
 
