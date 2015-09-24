@@ -7,9 +7,9 @@ This section would contain list of coding patterns to be utilised to make the mo
 >Configuration data that are reference with multiple keys (e.g. product/benefit/state/...) would be ideal     candidates
 >to be stored in a dictionary.
 >
->As a result accessing a particular could be coded as follows:
+>_As a result accessing a particular setting could be coded as follows:_
 >
 >`ConfigData[product][benefit][state]['STDY'].value `
 >
->could be the stamp duty value for a specific product, benefit and state.
+>_to refer to the stamp duty value for a specific product, benefit and state._
 >
