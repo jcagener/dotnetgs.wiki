@@ -1,13 +1,13 @@
-# This section shall describe the user experience requirements
+## This section shall describe the user experience requirements
 
-## Top Menu
+### Top Menu
 
-## Side Menu
+### Side Menu
 
-## Modals
+### Modals
 
-## Messaging
+### Messaging
 
-## Grouping
+### Grouping
 
-## Fields
+### Fields
