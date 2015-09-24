@@ -1,6 +1,8 @@
 ## Gettings Started with Dot Net MVC (from a legacy environment)
 
+<pre>
 The objective of this project is to identify the various concerns when creating a Dot Net platform to run an existing business application.  As a starting point the MVC design pattern will be used as the guiding principle.
+</pre>
 
 ### The Application
 The application requires database and shall provide online and batch processes.
@@ -12,6 +14,7 @@ The application requires database and shall provide online and batch processes.
 >The application shall be implemented using a combination of Web API and Web UI.  The former shall provide the
 >data facility while the latter shall provide the rendering service.  Decoupling the two would allow development
 >activities to be started at the same time with the final stages being devoted to the coupling of the two.
+</pre>
 
 The following aspects will need to be addressed
 
