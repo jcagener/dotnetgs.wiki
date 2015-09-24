@@ -25,3 +25,13 @@ The following aspects will need to be addressed
 1. Collection Processing
 1. Exception Handling
 1. Logging
+
+
+### Development Standards
+
+1. Coding Standards
+1.1. C#
+1.1. Javascript
+1.1. HTML/CSS
+1. Testing
+1. Documentation
