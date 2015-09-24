@@ -9,15 +9,15 @@ The application requires database and shall provide online and batch processes.
 
 The following aspects will need to be addressed
 
-1. **User Experience (UX)**
-1. **Session Management**
-1. **Batch Management**
+1. User Experience (UX)
+1. Session Management
+1. Batch Management
 
 ### Batch Process
 
-1. **Scheduling**
-1. **Reports**
-1. **Logging**
+1. Scheduling
+1. Reports
+1. Logging
 
 ### Software Modules (Packages)
 1. Packaging
