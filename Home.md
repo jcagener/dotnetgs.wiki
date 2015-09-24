@@ -5,7 +5,7 @@ The objective of this project is to identify the various concerns when creating 
 ## The Application
 The application requires database and shall provide online and batch processes.
 
-### The Online Interface
+### Online Interface
 
 The following aspects will need to be addressed
 
@@ -13,9 +13,15 @@ The following aspects will need to be addressed
 1. **Session Management**
 1. **Batch Management**
 
-
-### The Batch Process
+### Batch Process
 
 1. **Scheduling**
 1. **Reports**
 1. **Logging**
+
+### Software Modules (Packages)
+1. Packaging
+1. Database access
+1. Collection Processing
+1. Exception Handling
+1. Logging
