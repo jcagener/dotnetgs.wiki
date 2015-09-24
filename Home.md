@@ -20,7 +20,7 @@ The following aspects will need to be addressed
 1. Logging
 
 ### Software Modules (Packages)
-1. Packaging
+1. [Packaging](../wiki/Packaging)
 1. Database access
 1. Collection Processing
 1. Exception Handling
