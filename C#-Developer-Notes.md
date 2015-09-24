@@ -9,7 +9,7 @@ This section would contain list of coding patterns to be utilised to make the mo
 >
 >As a result accessing a particular could be coded as follows:
 >
->ConfigData[product][benefit][state]['STDY'].value 
+>`ConfigData[product][benefit][state]['STDY'].value `
 >
 >could be the stamp duty value for a specific product, benefit and state.
 >
