@@ -1,6 +1,6 @@
 This section describes the different requirements and the technology components that will comprise to deliver the Online Interface.
 
-As with all web solutions, the architecture will be divided into the server and client sides.  Although, there are some items that can easily be decided as to where should they reside, there are a number of items that may not be as easy.  For example, databases will always have to be in the server side, while, page aesthetics will be in the client side.
+As with all web solutions, the architecture will be divided into the server and client sides.  Although, there are some items that can easily be decided as to where they should reside, there are a number of items that may not be as easy.  For example, databases will always have to be in the server side, while, page aesthetics will be in the client side.  
 
 For enterprise applications, business objects are presumably server residents.  However, some business validations may be relegated to the client side to improve the user experience.
 
