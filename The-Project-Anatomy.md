@@ -2,7 +2,8 @@ The Application solution will be divided into two projects - the Web API and the
 
 ### Web API
 
-The API shall contain all the business operations 
+The API shall contain all the business operations required to implement the solution.  These operations could be the direct endpoints invoked by the users or environmental operations as required by the application such as setting configurations and references.
+
 
 ### Web UI
 
