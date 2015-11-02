@@ -3,7 +3,7 @@ This section enumerates the main items for consideration to identify abstract cl
 The two main systems involved are:
 * Administration
 
-This encompasses the creation and maintenance of policies which is comprised of benefits.
+This encompasses the creation and maintenance of policies and their benefits.
 * Billing
 
-Billing is always based on the policy level, derived from each of the accompanying benefits.
+Billing is always done on the policy the total premium of which is derived from each of its benefits.
